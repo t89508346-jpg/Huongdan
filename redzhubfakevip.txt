@@ -3744,7 +3744,7 @@ local v466 = vu32:MakeWindow({
 })
 
 v466:AddMinimizeButton({
-    Button = { Image = "rbxassetid://1000001046", BackgroundTransparency = 0 },
+    Button = { Image = "rbxassetid://135364660859020", BackgroundTransparency = 0 },
     Size = UDim2.new(0, 35, 0, 35),
     Corner = { CornerRadius = UDim.new(0.25, 0) },
 })
@@ -3764,8 +3764,8 @@ local v496 = v466:MakeTab({"Misc", "settings"})
 v484:AddDiscordInvite({
     Name = "DesplockHub | Community",
     Description = "Join server to receive Update",
-    Logo = "rbxassetid://1000001046",
-    Invite = "http://discord.gg/4ymUPpKH2E"
+    Logo = "rbxassetid://135364660859020",
+    Invite = "http://discord.gg/wsyDqnWM93"
 })
 _G.SelectWeapon = "Melee"
 task.spawn(function()
@@ -6636,7 +6636,7 @@ if World3 then
                                             game.StarterGui:SetCore("SendNotification", {
                                                 Title = "BuiThang Hub ",
                                                 Text = "Use! - Yama or Tushita",
-                                                con = "rbxassetid://1000001046",
+                                                con = "rbxassetid://135364660859020",
                                                 Duration = 10
                                             })
                                             v798 = true
